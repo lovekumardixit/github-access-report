@@ -25,6 +25,12 @@ This Spring Boot application connects to the GitHub REST API and generates an ac
 
 ---
 
+Screenshots!
+<img width="1513" height="725" alt="1" src="https://github.com/user-attachments/assets/d085fced-5b3f-4360-8d7e-63eb7594f6ed" />
+<img width="1518" height="733" alt="2" src="https://github.com/user-attachments/assets/41ebb0dc-969b-4dfa-893a-a523edad560a" />
+
+
+
 ## Configuration
 
 Set the following environment variable before running the application.
