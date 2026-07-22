@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: github-access-report
+
+github:
+  base-url: https://api.github.com
+  token: ${GITHUB_TOKEN}
+server:
+  port: 8080
